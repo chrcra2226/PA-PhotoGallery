@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Christopher Crayton - Photo Gallery</string>
+    <string name="txt_title">Christopher Crayton - My Photo Gallery</string>
+    <string name="txt_wonder1">Great Wall</string>
+    <string name="txt_wonder2">Egypt Tomb</string>
+    <string name="txt_wonder3">South American Statue</string>
+    <string name="txt_wonder4">Machu Pichu</string>
+    <string name="txt_wonder5">Aztec Building</string>
+    <string name="txt_wonder6">Coliseum</string>
+    <string name="desc_large_image">Larger view of the selected image</string>
+</resources>
